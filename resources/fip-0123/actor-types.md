@@ -23,8 +23,8 @@ Actor type names defined by [FIP-0123](https://github.com/filecoin-project/FIPs/
 | `paymentchannel` | active | genesis | | Payment channel |
 | `multisig` | active | genesis | | Multisig wallet |
 | `reward` | active | genesis | | Block reward (f02) |
-| `verifiedregistry` | retired | genesis | [FIP-0121](../../FIPS/fip-0121.md) activation | Verified registry (f06) |
-| `datacap` | retired | actors v9, nv17, [FIP-0045](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0045.md) | [FIP-0121](../../FIPS/fip-0121.md) activation | DataCap token (f07) |
+| `verifiedregistry` | retired | genesis | [FIP-0121](../../FIPS/fip-0121.md) | Verified registry (f06) |
+| `datacap` | retired | actors v9, nv17, [FIP-0045](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0045.md) | [FIP-0121](../../FIPS/fip-0121.md) | DataCap token (f07) |
 | `placeholder` | active | actors v10, nv18, [FIP-0048](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0048.md) | | Address placeholder for f4 addresses before deployment |
 | `evm` | active | actors v10, nv18, [FIP-0054](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0054.md) | | EVM smart contract |
 | `eam` | active | actors v10, nv18, [FIP-0055](https://github.com/filecoin-project/FIPs/blob/master/FIPS/fip-0055.md) | | Ethereum address manager (f010) |
