@@ -48,7 +48,7 @@ Read the actors, VM or client code the FIP changes, and verify its claims (metho
 
 ## Pull requests
 
-- Title PRs `FIP-NNNN: <change>` (or `FRC-NNNN:`), using the assigned number once there is one.
+- Title PRs as `CONTRIBUTING.md` lists, since the squash-merge title becomes the commit message: `FIP-NNNN: <change>` (or `FRC-NNNN:`, `FIP-XXXX:` until a number is assigned), `FIP-NNNN: Update to <Status>` for a status change, `FIP-0001: Add <name> as a FIP editor` for the editor list, and `docs: <change>` for repository docs.
 - Report suspected vulnerabilities as the [Filecoin security policy](https://github.com/filecoin-project/community/blob/master/SECURITY.md) describes, never in a public issue, Discussion or FIP.
 
 ## Maintaining agent context
